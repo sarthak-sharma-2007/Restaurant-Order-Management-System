@@ -25,12 +25,4 @@ A simple console-based **Restaurant Order Management System** written in C using
 
 ---
 
-## Compilation and Execution
-
-### Using GCC (Linux / macOS / MinGW on Windows)
-
-1. Save the source code in a file named `restaurant_queue.c`.
-2. Compile the program:
-   ```bash
-   gcc restaurant_queue.c -o restaurant_queue
 
